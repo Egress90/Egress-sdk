@@ -1,0 +1,52 @@
+{
+  "name": "@egress90/sdk",
+  "version": "0.1.0",
+  "description": "TypeScript client for the SEP-31 sending flow on Stellar: discovery, SEP-10 auth, SEP-12, SEP-38, SEP-31, payment and status.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "example": "tsx examples/pay-invoice.ts",
+    "test:testnet": "vitest run test/testnet.test.ts"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Egress90/Egress-sdk.git"
+  },
+  "keywords": [
+    "stellar",
+    "sep-31",
+    "anchor",
+    "payouts",
+    "ai-agents"
+  ]
+}
