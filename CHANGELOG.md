@@ -8,3 +8,4 @@
 - Classic payment with the anchor's memo; strkey validation; `W...` destinations refused.
 - `EgressClient` high-level client, typed errors (`CustomerInfoNeededError`, `TransactionInfoNeededError`).
 - Tests against local mock anchor and Horizon servers; opt-in read-only testnet check.
+- Documentation: GitBook-compatible `docs/` with quick start, concepts and worked numbers, guides per reader, SDK and MCP references, threat model, compatibility, limitations, FAQ, troubleshooting and developer guide.

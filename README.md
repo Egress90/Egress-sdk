@@ -32,7 +32,7 @@ npm ci
 npm run build
 ```
 
-Requires Node.js 20 or later.
+Requires Node.js 20 or later as declared in `package.json`; the dependencies (`@stellar/stellar-sdk` 17.5, `vitest` 5.1) declare Node.js 22.12 or later, which is the version the documentation was verified on (see [compatibility](docs/project/compatibility.md)).
 
 ## Quick start
 
@@ -90,7 +90,7 @@ See `.env.example` (names only).
 
 ## Compatibility
 
-Node.js 20 and 22 (tested in CI). `@stellar/stellar-sdk` 17.5. Testnet and local networks.
+Node.js 20 and 22 in the CI matrix; verified locally on Node.js 24.15 (see [compatibility](docs/project/compatibility.md)). `@stellar/stellar-sdk` 17.5. Testnet and local networks.
 
 ## Testing
 
@@ -116,7 +116,7 @@ build/sign/submit, status polling) against local mock anchor and Horizon servers
 
 ## Documentation
 
-[docs/README.md](docs/README.md) (also published as a GitBook, see `.gitbook.yaml`).
+[docs/README.md](docs/README.md) (also published as a GitBook, see `.gitbook.yaml`): [quick start](docs/getting-started/quick-start.md), [how it works](docs/concepts/how-it-works.md), guides for [business owners](docs/guides/business-owners.md), [SDK integrators](docs/guides/sdk-integrators.md), [agent builders](docs/guides/agent-builders.md) and [reviewers](docs/guides/reviewers.md), the [reference](docs/reference/sdk-client.md), [threat model](docs/security/threat-model.md), [limitations](docs/project/limitations.md), [FAQ](docs/project/faq.md), [troubleshooting](docs/project/troubleshooting.md) and the [developer guide](docs/developer/setup.md).
 Open tasks for contributors: [docs/wave-issues.md](docs/wave-issues.md).
 
 ## Related projects
