@@ -5,6 +5,7 @@
 ## Getting started
 
 * [Quick start](getting-started/quick-start.md)
+* [MCP client setup](getting-started/client-setup.md)
 
 ## Concepts
 
@@ -17,6 +18,7 @@
 * [Business and finance owners](guides/business-owners.md)
 * [SDK integrators](guides/sdk-integrators.md)
 * [Agent builders](guides/agent-builders.md)
+* [Embedders](guides/embedding.md)
 * [Security and compliance reviewers](guides/reviewers.md)
 
 ## Reference
